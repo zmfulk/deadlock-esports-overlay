@@ -196,6 +196,11 @@ class OverlayController(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("Deadlock Broadcast Controller")
+
+        icon_path = os.path.join(BASE_DIR, "gui_icon.ico")
+        if os.path.exists(icon_path):
+            self.iconbitmap(icon_path)
+            
         self.geometry("950x800")
         self.configure(padx=10, pady=10)
 
